@@ -1,0 +1,10 @@
+streamlit
+streamlit-webrtc
+opencv-python-headless
+av
+numpy
+torch
+mediapipe
+scikit-learn
+opencv-python
+torchvision
